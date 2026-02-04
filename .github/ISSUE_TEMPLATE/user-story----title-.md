@@ -1,5 +1,5 @@
 ---
-name: User Story <Number>
+name: 'User Story:  <Title>'
 about: Template for user story
 title: ''
 labels: ''
